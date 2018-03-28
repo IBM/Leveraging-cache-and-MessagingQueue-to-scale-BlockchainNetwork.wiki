@@ -14,7 +14,7 @@ Emerging Tech - Blockchain
 
 # Introduction
 
-Congrats! You have made it to the fourth in a series of journeys that teach you how to get up and going creating a Blockchain application using Fabric-Node-SDK. Now that you know how to create the network, you are ready to learn how to integrate RabbitMQ and Redis Custer to scale our Blockchain application. Let's get started with scaling our blockchain application to large number of request.
+Congrats! You have made it to the fourth in a series of journeys that teach you how to get up and get going creating a Blockchain application using Fabric-Node-SDK. Now that you know how to create the network, you are ready to learn how to integrate RabbitMQ and Redis Custer to scale our Blockchain application. Let's get started with scaling our blockchain application to handle a large number of requests.
 
 # Authors
 
