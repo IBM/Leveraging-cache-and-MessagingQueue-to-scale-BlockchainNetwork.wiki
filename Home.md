@@ -2,11 +2,11 @@ Welcome to the controlling-flow-ofRequests-toBlockchain-using-Redis-and-RabbitMQ
 
 # Short Name
 
-Integrate RabbitMQ and Redis Custer in Blockchain Network
+Integrate RabbitMQ and Redis Cluster with a Blockchain Network
 
 # Short Description
 
-Control flow of request to blockchain network using RabbitMQ and Redis Custer.
+Control flow of requests to Blockchain network using RabbitMQ and Redis Cluster.
 
 # Offering Type
 
@@ -14,7 +14,7 @@ Emerging Tech - Blockchain
 
 # Introduction
 
-Congrats! You have made it to the fourth in a series of journeys that teach you how to get up and get going creating a Blockchain application using Fabric-Node-SDK. Now that you know how to create the network, you are ready to learn how to integrate RabbitMQ and Redis Custer to scale our Blockchain application. Let's get started with scaling our blockchain application to handle a large number of requests.
+Congrats! You have made it to the fourth in a series of patterns that teaches a developer how to get up and get going creating a Blockchain application using Fabric-Node-SDK. Now that you know how to create the network and define operations that can be done on the network you are ready to learn how to integrate RabbitMQ and Redis Custer to scale your Blockchain application. Let's get started with optimizing our blockchain application to handle a large number of requests.
 
 # Authors
 
@@ -33,7 +33,7 @@ In progress
 
 # Overview
 
-In this pattern, we will configure Redis and RabbitMQ cluster in our application architecture. With the direct use of REST API calls, it is not possible to control the number of requests sent to blockchain network, this might cause errors such as read/write conflicts etc. In order to control the flow of request sent to blockchain network and scale our application, we will use RabbitMQ cluster with 3 nodes consisting of mirrored queues to queue the user requests and Redis cluster with 6 nodes (3 master and 3 slaves) where results of execution are store for a short duration. In architecture diagram, we have RabbitMQ producer present in API containers that queue the requests to RabbitMQ cluster and RabbitMQ consumers configured with an instance of Fabric-Node-SDK in Task execution containers to consume the requests from users and send it blockchain network for execution.
+In this pattern, we will configure Redis and RabbitMQ cluster in our application architecture. With the direct use of REST API calls, it is not possible to control the number of requests sent to blockchain network, this might cause errors such as read/write conflicts etc. In order to control the flow of request sent to blockchain network and scale our application, we will do 2 things 1) use RabbitMQ cluster with 3 nodes consisting of mirrored queues to order the user requests and then 2) use Redis cluster with 6 nodes (3 master and 3 slaves) where results of execution are stored for a short duration. In the architecture diagram, we have the RabbitMQ producer present in API containers that queue the requests to the RabbitMQ cluster.  The RabbitMQ consumers is also configured with an instance of Fabric-Node-SDK in Task execution containers to consume the requests from users and send it blockchain network for execution.
 
 
 # Flow
