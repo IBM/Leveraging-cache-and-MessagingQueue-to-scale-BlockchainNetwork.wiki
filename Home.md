@@ -29,7 +29,7 @@ N/A
 
 # Video
 
-In progress
+https://youtu.be/gdyQFXiAmRE
 
 # Overview
 
