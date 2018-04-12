@@ -2,7 +2,7 @@ Welcome to the controlling-flow-ofRequests-toBlockchain-using-Redis-and-RabbitMQ
 
 # Short Name
 
-Integrate RabbitMQ and Redis Cluster with a Blockchain Network
+Leveraging Cache and Messaging Queue to scale Blockchain Network
 
 # Short Description
 
